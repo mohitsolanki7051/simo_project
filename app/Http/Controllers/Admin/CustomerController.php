@@ -84,7 +84,7 @@ public function create(Request $request)
             'parent_party_id' => 'nullable|exists:customers,_id',
             'gst_number' => [
                 'nullable',
-                'regex:/^[0-9]{2}[A-Z]{5}[0-9]{4}[A-Z]{1}[1-9A-Z]{1}Z[0-9A-Z]{1}$/'
+                'regex:/^[0-9]{2}[A-Z]{5}[0-9]{4}[A-Z]{1}[1-9A-Z]{1}[0-9A-Z]{1}[0-9A-Z]{1}$/'
             ],
             'pan_number' => [
                 'nullable',
@@ -239,7 +239,7 @@ public function edit($id)
             'parent_party_id' => 'nullable|exists:customers,_id',
             'gst_number' => [
                 'nullable',
-                'regex:/^[0-9]{2}[A-Z]{5}[0-9]{4}[A-Z]{1}[1-9A-Z]{1}Z[0-9A-Z]{1}$/'
+                'regex:/^[0-9]{2}[A-Z]{5}[0-9]{4}[A-Z]{1}[1-9A-Z]{1}[0-9A-Z]{1}[0-9A-Z]{1}$/'
             ],
             'pan_number' => [
                 'nullable',
